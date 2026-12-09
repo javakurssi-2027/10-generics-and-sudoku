@@ -1,0 +1,28 @@
+{
+  "tests": [
+    {
+      "name": "Randomizer.java",
+      "run": "./gradlew test --tests RandomizerTest",
+      "timeout": "1m",
+      "points": 25
+    },
+    {
+      "name": "Generic randomizer",
+      "run": "./gradlew test --tests GenericRandomizerTest",
+      "timeout": "1m",
+      "points": 25
+    },
+    {
+      "name": "Grid.java",
+      "run": "./gradlew test --tests GridTest",
+      "timeout": "1m",
+      "points": 25
+    },
+    {
+      "name": "Sudoku.java",
+      "run": "./gradlew test --tests SudokuTest",
+      "timeout": "1m",
+      "points": 25
+    }
+  ]
+}
